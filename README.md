@@ -1,2 +1,2 @@
 # Cpp-Practice
-My university C++ programming practice and projects.
+My university C++ programming practice and project.
